@@ -19,32 +19,26 @@ I have been doing Advent of Code since **2020** when I first heard about during 
 | [2021](./2021) | Go | 37 |
 | [2022](./2022) | Rust | 33 |
 | [2023](./2023) | Kotlin | 15 |
+| [2023](./2023) | Kotlin | 28 |
 
 I am doing a full time job now so it becomes a little difficult to find time everyday to do these problems but heck I am gonna try my best because I enjoy this festive problem solving.
 
-## Story of 2024
+## Story of 2026
 
-The Chief Historian is always present for the big Christmas sleigh launch, but nobody has seen him in months! Last anyone heard, he was visiting locations that are historically significant to the North Pole; a group of Senior Historians has asked you to accompany them as they check the places they think he was most likely to visit.
+"So, you know how we've been having such bad weather?" The Elf's hat is almost blown off her head as she leads you further into the outskirts of the North Pole complex. "The planes haven't been able to fly for a while, which means we're getting quite low on supplies. If we don't get new parts soon, we won't have time to make all the presents for Christmas!"
 
-As each location is checked, they will mark it on their list with a star. They figure the Chief Historian must be in one of the first fifty places they'll look, so in order to save Christmas, you need to help them get fifty stars on their list before Santa takes off on December 25th.
+She leads you around a corner and toward a building you've never been inside. "Of course, we haven't always used planes." You almost trip over a long piece of metal as she slowly pushes open a rusty door on the side of the building. It takes your vision a few moments to adjust to the darkness; at first, all you can make out is dust and cobwebs.
 
-Collect stars by solving puzzles. Two puzzles will be made available on each day in the Advent calendar; the second puzzle is unlocked when you complete the first. Each puzzle grants one star. Good luck!
+"That brings us to our backup plan." You finally manage to resolve the large machine in the middle of the room: it's a giant Christmas train! Elves are hurriedly cleaning, organizing, loading, and otherwise preparing the train for immediate departure.
+
+The Elf carefully leads you through the chaos. "There's an old rail network that reaches enough of the important facilities near here to get us what we need, if you're quick." Clearly, the Elves have already decided that you will be going on this mission.
+
+To save Christmas, the Elves need you to return with the supplies they need by December 12th.
+
+Collect stars by solving puzzles. Two puzzles will be made available on each day; the second puzzle is unlocked when you complete the first. Each puzzle grants one star. Good luck!
 
 ## My Solutions
 
 | Day                                                                 | Part One | Part Two |
 |---------------------------------------------------------------------|:--------:|:--------:|
-| [Day 1: Historian Hysteria](./lib/advent_of_code/day_01.ex)         |    🌟    |    🌟    |
-| [Day 2: Red-Nosed Reports](./lib/advent_of_code/day_02.ex)          |    🌟    |    🌟    |
-| [Day 3: Mull It Over](./lib/advent_of_code/day_03.ex)               |    🌟    |    🌟    |
-| [Day 4: Ceres Search](./lib/advent_of_code/day_04.ex)               |    🌟    |    🌟    |
-| [Day 5: Print Queue](./lib/advent_of_code/day_05.ex)                |    🌟    |    🌟    |
-| [Day 6: Guard Gallivant](./lib/advent_of_code/day_06.ex)            |    🌟    |          |
-| [Day 7: Bridge Repair](./lib/advent_of_code/day_07.ex)              |    🌟    |    🌟    |
-| [Day 8: Resonant Collinearity](./lib/advent_of_code/day_08.ex)      |    🌟    |    🌟    |
-| [Day 9: Disk Fragmenter](./lib/advent_of_code/day_09.py)            |    🌟    |    🌟    |
-| [Day 10: Resonant Collinearity](./lib/advent_of_code/day_10.ex)     |    🌟    |    🌟    |
-| [Day 11: Plutonian Pebbles](./lib/advent_of_code/day_11.ex)         |    🌟    |    🌟    |
-| [Day 12: Garden Groups](./lib/advent_of_code/day_12.ex)             |    🌟    |    🌟    |
-| [Day 13: Claw Contraption](./lib/advent_of_code/day_13.ex)          |    🌟    |    🌟    |
-| [Day 14: Restroom Redoubt](./lib/advent_of_code/day_14.ex)          |    🌟    |    🌟    |
+| [Day 1: Dusty Shed](./src/Day01.kt)                                 |    🌟    |    🌟    |

@@ -1,0 +1,8 @@
+[
+  {
+    "label": "Run current day",
+    "command": "./gradlew run$ZED_STEM --console=plain",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["kotlin-main"]
+  }
+]
