@@ -42,3 +42,4 @@ Collect stars by solving puzzles. Two puzzles will be made available on each day
 | Day                                                                 | Part One | Part Two |
 |---------------------------------------------------------------------|:--------:|:--------:|
 | [Day 1: Dusty Shed](./src/Day01.kt)                                 |    🌟    |    🌟    |
+| [Day 2: Fulminating Farmland](./src/Day02.kt)                       |    🌟    |    🌟    |
