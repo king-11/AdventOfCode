@@ -44,3 +44,4 @@ Collect stars by solving puzzles. Two puzzles will be made available on each day
 | [Day 1: Dusty Shed](./src/Day01.kt)                                 |    🌟    |    🌟    |
 | [Day 2: Fulminating Farmland](./src/Day02.kt)                       |    🌟    |    🌟    |
 | [Day 3: Foggy Forest](./src/Day03.kt)                               |    🌟    |    🌟    |
+| [Day 4: Perilous Pier](./src/Day04.kt)                              |    🌟    |    🌟    |
